@@ -1,0 +1,23 @@
+
+body {
+    background-color: #977957;
+    color: rgb(0, 0, 0);
+    font-family: "Roboto Slab", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+
+button {
+    background-color: #d8be9f;
+    color: rgb(0, 0, 0);
+    font-family: "Roboto Slab", sans-serif;
+}
+.passo {
+    display: none;
+}
+.passo.ativo {
+    display:block;
+}
